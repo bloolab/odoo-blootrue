@@ -1,9 +1,10 @@
 import { onWillStart } from "@odoo/owl";
-import { BaseOptionComponent } from "@html_builder/core/utils";
+import { registry } from "@web/core/registry";
+import { BaseOptionComponent } from "@html_builder/core/base_option_component";
 
 export class BlooTrueOption extends BaseOptionComponent {
+    static id = "blootrue_option";
     static template = "blootrue.BlooTrueOption";
-    static selector = ".s_blootrue";
     static dependencies = ["blootrueOption"];
 
     setup() {
@@ -18,3 +19,5 @@ export class BlooTrueOption extends BaseOptionComponent {
         });
     }
 }
+
+registry.category("website-options").add(BlooTrueOption.id, BlooTrueOption);

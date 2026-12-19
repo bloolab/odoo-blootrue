@@ -2,10 +2,10 @@
 <templates xml:space="preserve">
 
 <t t-name="blootrue.BlooTrueOption">
-    <BuilderRow label.translate="Widget" t-if="state.widgets.length">
+    <BuilderRow label.translate="Widget" t-if="this.state.widgets.length">
         <BuilderSelect action="'blootrueWidget'">
             <BuilderSelectItem actionValue="''">Pick a widget</BuilderSelectItem>
-            <t t-foreach="state.widgets" t-as="w" t-key="w.key">
+            <t t-foreach="this.state.widgets" t-as="w" t-key="w.key">
                 <BuilderSelectItem actionValue="w.key" actionParam="w.label"><t t-out="w.label"/></BuilderSelectItem>
             </t>
         </BuilderSelect>
@@ -13,12 +13,18 @@
     <BuilderRow label.translate="Or paste">
         <BuilderTextInput action="'blootrueWidget'" placeholder.translate="Widget ID or embed code"/>
     </BuilderRow>
-    <div class="px-3 pb-2 small text-muted" t-if="!state.connected">
+    <div class="px-3 pb-2 small text-muted" t-if="!this.state.connected">
         Connect BlooTrue in Settings, Website, BlooTrue Reviews to pick from your widgets here.
     </div>
-    <div class="px-3 pb-2 small text-muted" t-elif="!state.widgets.length">
-        No widgets yet in <t t-out="state.account"/>. Make one at app.blootrue.com, then reopen this panel.
+    <div class="px-3 pb-2 small text-muted" t-elif="!this.state.widgets.length">
+        No widgets yet in <t t-out="this.state.account"/>. Make one at app.blootrue.com, then reopen this panel.
     </div>
+</t>
+
+<t t-inherit="website.BuilderOptions" t-inherit-mode="extension">
+    <xpath expr="//t[@id='snippet_specific_options']" position="after">
+        <blootrue_option selector=".s_blootrue"/>
+    </xpath>
 </t>
 
 </templates>

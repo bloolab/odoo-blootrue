@@ -1,27 +1,23 @@
 import { Plugin } from "@html_editor/plugin";
 import { registry } from "@web/core/registry";
 import { BuilderAction } from "@html_builder/core/builder_action";
-import { before, SNIPPET_SPECIFIC_END } from "@html_builder/utils/option_sequence";
-import { withSequence } from "@html_editor/utils/resource";
 import { mountClass, parseWidget } from "@blootrue/interactions/embed";
-import { BlooTrueOption } from "./blootrue_option";
 
 /**
- * The BlooTrue Reviews block in the website builder (Odoo 19.0).
+ * The BlooTrue Reviews block in the website builder (Odoo 20.0).
  *
  * The panel (blootrue_option.js) lists the connected account's widgets and
  * takes a pasted widget ID or embed code too. Either way the block stores
  * only the widget's mount class in data-bt-widget, after the same check the
- * live site makes (embed.js). This is the 19.0 copy (builder-19.0/ in the
- * source, put in place by build.sh); 19.0 declares options in JS, 20.0 in XML.
+ * live site makes (embed.js). Odoo 19.0 has its own copy of this folder
+ * (builder-19.0/ in the source, written by build.sh).
  */
 export class BlooTrueOptionPlugin extends Plugin {
     static id = "blootrueOption";
     static shared = ["fetchWidgets"];
     resources = {
-        builder_options: [withSequence(before(SNIPPET_SPECIFIC_END), BlooTrueOption)],
         builder_actions: { BlooTrueWidgetAction },
-        clean_for_save_handlers: ({ root }) => this.cleanForSave(root),
+        clean_for_save_processors: this.cleanForSave.bind(this),
     };
 
     async fetchWidgets() {

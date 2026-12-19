@@ -2,7 +2,7 @@
 # (version prefix and the website builder files); see README.md.
 {
     'name': 'Live Reviews Widget: Google, Trustpilot & 30+ Platforms',
-    'version': '19.0.1.0.0',
+    'version': '20.0.1.0.0',
     'summary': 'Show your real Google, Facebook, Trustpilot and Yelp reviews on your Odoo website, always up to date',
     'description': """
 BlooTrue Reviews

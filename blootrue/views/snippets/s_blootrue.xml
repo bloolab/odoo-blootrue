@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        The BlooTrue Reviews block. The page stores only the widget's mount
+        class in data-bt-widget (picked in the block's panel); on the live
+        site blootrue_widget.js checks it, adds the mount and loads the
+        frozen public loader. Nothing from BlooTrue is saved into the page.
+    -->
+    <template id="s_blootrue" name="BlooTrue Reviews">
+        <section class="s_blootrue pt32 pb32" data-bt-widget="">
+            <div class="container">
+                <div class="s_blootrue_mount o_not_editable" contenteditable="false"/>
+            </div>
+        </section>
+    </template>
+</odoo>

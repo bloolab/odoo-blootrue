@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Shown only when connecting did not finish; a success goes straight back to Settings. -->
+    <template id="connect_result" name="BlooTrue: connect result">
+        <t t-call="web.layout">
+            <t t-set="title">BlooTrue Reviews</t>
+            <div style="max-width:520px;margin:12vh auto;padding:32px;font:15px/1.5 system-ui,sans-serif;color:#1f2937;border:1px solid #e5e7eb;border-radius:12px">
+                <h1 style="font-size:20px;margin:0 0 12px">BlooTrue Reviews</h1>
+                <p t-out="message" t-attf-style="margin:0 0 24px;color:#{'#1f2937' if ok else '#b91c1c'}"/>
+                <a t-att-href="settings" style="display:inline-block;padding:10px 18px;border-radius:8px;background:#2563eb;color:#fff;text-decoration:none">Back to Settings</a>
+            </div>
+        </t>
+    </template>
+</odoo>

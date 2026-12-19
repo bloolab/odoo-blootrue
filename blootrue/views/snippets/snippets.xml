@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="snippets" inherit_id="website.snippets" name="BlooTrue Reviews snippet">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="blootrue.s_blootrue" string="BlooTrue Reviews" group="people"
+               t-image-preview="/blootrue/static/src/img/s_blootrue_preview.png"
+               t-thumbnail="/blootrue/static/src/img/s_blootrue.svg">
+                <keywords>reviews, google reviews, testimonials, rating, stars, trustpilot, facebook, yelp, tripadvisor, widget, blootrue</keywords>
+            </t>
+        </xpath>
+    </template>
+</odoo>

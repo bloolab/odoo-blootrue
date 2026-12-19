@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.blootrue</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="website.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='website']" position="inside">
+                <block title="BlooTrue Reviews" id="blootrue_settings" groups="base.group_system">
+                    <setting id="blootrue_connect_setting" string="BlooTrue account"
+                             help="Connect once, then drop the BlooTrue Reviews block on any page (edit the page, People category) and pick a widget.">
+                        <field name="blootrue_connected" invisible="1"/>
+                        <div class="content-group mt8" invisible="blootrue_connected">
+                            <button name="action_blootrue_connect" type="object" string="Connect BlooTrue" class="btn-primary"/>
+                            <div class="text-muted mt8">No account yet? You can make a free one on the next page.</div>
+                        </div>
+                        <div class="content-group mt8" invisible="not blootrue_connected">
+                            <div>Connected as <field name="blootrue_account" class="oe_inline fw-bold" readonly="1"/><span invisible="not blootrue_plan">, <field name="blootrue_plan" class="oe_inline" readonly="1"/> plan</span>.</div>
+                            <div class="text-muted"><field name="blootrue_widget_count" class="oe_inline" readonly="1"/> widgets to pick from.</div>
+                            <div class="mt8">
+                                <button name="action_blootrue_refresh" type="object" string="Refresh widgets" class="btn-link"/>
+                                <button name="action_blootrue_disconnect" type="object" string="Disconnect" class="btn-link"
+                                        confirm="Disconnect BlooTrue? Widgets already on your pages keep showing."/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

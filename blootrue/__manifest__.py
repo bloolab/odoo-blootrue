@@ -1,19 +1,40 @@
-# BlooTrue Reviews for Odoo. build.sh writes the 19.0 package from this one
-# (version prefix and the website builder files); see README.md.
 {
-    'name': 'Live Reviews Widget: Google, Trustpilot & 30+ Platforms',
-    'version': '20.0.1.0.0',
-    'summary': 'Show your real Google, Facebook, Trustpilot and Yelp reviews on your Odoo website, always up to date',
+    'name': 'Google Reviews Widget',
+    'version': '20.0.1.0.1',
+    'summary': 'Show your reviews from Google, Facebook, Trustpilot, Yelp, Tripadvisor and 30+ other platforms on your Odoo website. Needs a free BlooTrue account',
     'description': """
-BlooTrue Reviews
-================
-Connect your BlooTrue account, drop the BlooTrue Reviews block on any page
-and pick one of your widgets. New reviews show up on their own.
+Google Reviews Widget
+=====================
+A website block that shows your reviews from Google, Facebook, Trustpilot,
+Yelp, Tripadvisor and 30+ other platforms. Connect your BlooTrue account, drop
+the BlooTrue Reviews block on any page and pick one of your widgets.
+
+An outside service
+------------------
+The block shows widgets from BlooTrue, an outside service run by BlooLab
+Technologies Inc. It needs a free BlooTrue account. The free plan shows 1
+widget with the latest 10 reviews. Paid plans are billed by BlooTrue, not
+through Odoo.
+
+What is sent to BlooTrue, and when
+----------------------------------
+* When an administrator clicks Connect BlooTrue in Settings: this site's
+  address, the platform (Odoo) and this module's version. Odoo sends nothing
+  before that click.
+* While connected: a request for the list of your widgets, when Settings or
+  the block's panel is opened.
+* When you disconnect or uninstall: that the connection has ended, or that the
+  module was uninstalled.
+* When someone visits a page with the block: their browser loads the widget
+  from api.blootrue.com.
+
+Nothing else from Odoo is sent: no customers, orders or users.
+Privacy policy: www.blootrue.com/legal/privacy
 """,
     'category': 'Website/Website',
     'author': 'BlooLab Technologies Inc.',
     'maintainer': 'BlooLab Technologies Inc.',
-    'website': 'https://www.blootrue.com/blog/how-to-add-reviews-to-odoo',
+    'website': 'https://www.blootrue.com',
     'support': 'info@blootrue.com',
     'license': 'LGPL-3',
     'depends': ['website'],

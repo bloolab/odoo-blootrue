@@ -27,7 +27,7 @@ own Embed Code block:
 1. Copy the `blootrue` folder from the branch for your Odoo version into your
    addons folder.
 2. In Odoo, open **Apps**, click **Update Apps List** and install
-   **Live Reviews Widget**.
+   **Google Reviews Widget**.
 
 ## Set up
 
@@ -38,11 +38,13 @@ own Embed Code block:
 
 ## What it sends and stores
 
-Connecting gives Odoo a token that can only list your widgets and name your
-account. It is kept in a system parameter that only administrators can read. A
+When you click Connect, Odoo sends BlooTrue your site's address, the platform
+(Odoo) and the module's version. Nothing else from Odoo is sent: no customers,
+orders or users. Connecting gives Odoo a token that can only list your widgets
+and name your account. It is kept in a system parameter that only administrators can read. A
 page stores only the widget's name in the code. Visitors' browsers load the
 widget from `api.blootrue.com`. Disconnecting or uninstalling ends the
-connection.
+connection, and BlooTrue is told.
 
 [Privacy policy](https://www.blootrue.com/legal/privacy) ·
 Questions: info@blootrue.com

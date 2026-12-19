@@ -1,62 +1,82 @@
-<section class="oe_container">
-    <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan" style="color:#3f4470">Your real reviews, on your Odoo website</h2>
-        <h3 class="oe_slogan">Google, Facebook, Trustpilot, Yelp, Tripadvisor and 30+ more platforms, in one block that stays up to date</h3>
-        <div class="oe_span12">
-            <img class="oe_picture oe_screenshot" src="screenshot_live.png" alt="A BlooTrue Google reviews slider on an Odoo page"/>
+<section class="container py-5">
+    <div class="row">
+        <div class="col-12 text-center">
+            <h2>Your real reviews, on your Odoo website</h2>
+            <p class="lead text-muted">Google, Facebook, Trustpilot, Yelp, Tripadvisor and 30+ other platforms, in one website block</p>
+        </div>
+        <div class="col-12 mt-3">
+            <img class="img-fluid border rounded" src="screenshot_live.png" alt="A Google reviews slider on an Odoo page"/>
         </div>
     </div>
 </section>
 
-<section class="oe_container oe_dark">
-    <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">Three steps</h2>
-        <div class="oe_span4">
-            <h3>1. Connect</h3>
-            <p>Settings, Website, BlooTrue Reviews, Connect. Sign in to BlooTrue (or make a free account) and approve. Odoo can then only list your widgets.</p>
-            <img class="oe_picture oe_screenshot" src="screenshot_settings.png" alt="The BlooTrue Reviews block in Website settings"/>
+<section class="container py-5 border-top">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Three steps</h2>
         </div>
-        <div class="oe_span4">
+        <div class="col-md-4">
+            <h3>1. Connect</h3>
+            <p>Settings, Website, BlooTrue Reviews, Connect BlooTrue. Sign in to BlooTrue, or make a free account, and approve. Odoo can then only list your widgets.</p>
+        </div>
+        <div class="col-md-4">
             <h3>2. Drop the block</h3>
             <p>Edit any page, open the People category (or search "BlooTrue") and drop the BlooTrue Reviews block where you want your reviews.</p>
         </div>
-        <div class="oe_span4">
+        <div class="col-md-4">
             <h3>3. Pick a widget</h3>
             <p>Pick one of your widgets in the block's panel and save. You can also paste a widget ID or the embed code from your BlooTrue dashboard.</p>
         </div>
-        <div class="oe_span12">
-            <img class="oe_picture oe_screenshot" src="screenshot_builder.png" alt="Picking a widget in the BlooTrue Reviews block's panel"/>
+        <div class="col-12 mt-3">
+            <img class="img-fluid border rounded" src="screenshot_settings.png" alt="The BlooTrue Reviews settings before connecting"/>
+        </div>
+        <div class="col-12 mt-3">
+            <img class="img-fluid border rounded" src="screenshot_builder.png" alt="Picking a widget in the BlooTrue Reviews block's panel"/>
         </div>
     </div>
 </section>
 
-<section class="oe_container">
-    <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">What you get</h2>
-        <div class="oe_span6">
+<section class="container py-5 border-top">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">What the block does</h2>
             <ul>
-                <li>Real reviews from Google, Facebook, Trustpilot, Yelp, Tripadvisor and 30+ more platforms.</li>
-                <li>New reviews show up on their own. You design the widget once in BlooTrue.</li>
-                <li>Sliders, grids, lists, badges and more styles.</li>
-                <li>Widgets in 68+ languages. Review text is shown as it was written.</li>
-            </ul>
-        </div>
-        <div class="oe_span6">
-            <ul>
-                <li>Free plan: 1 widget showing your latest 10 reviews, no view caps.</li>
-                <li>Paid plans from $7 a month, billed yearly: unlimited reviews, new reviews every day, no badge, review rich snippets (stars in Google).</li>
-                <li>One small script, loaded only on pages with the block. Your page never waits on the review platforms.</li>
-                <li>The connection can only list your widgets. Disconnect any time; widgets already on your pages keep showing.</li>
+                <li>Shows four kinds of BlooTrue widgets: reviews, work showcase, photo quote form and video reviews.</li>
+                <li>Reviews come from Google, Facebook, Trustpilot, Yelp, Tripadvisor and 30+ other platforms. Their text is shown as it was written.</li>
+                <li>You design a widget in BlooTrue: sliders, grids, lists, badges and more. A change there shows on your Odoo pages without editing them.</li>
+                <li>Widget labels in 68+ languages.</li>
+                <li>The script loads only on pages that have the block.</li>
+                <li>In edit mode the block shows a note with the widget's name. The reviews show on the saved page.</li>
+                <li>Disconnect any time. Widgets already on your pages keep showing.</li>
             </ul>
         </div>
     </div>
 </section>
 
-<section class="oe_container oe_dark">
-    <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">Good to know</h2>
-        <div class="oe_span12">
-            <p>Works on Odoo.sh and self-hosted Odoo (Community and Enterprise). Odoo Online can't install modules from the Apps store; there, paste your BlooTrue embed code into Odoo's own Embed Code block instead. Our guide: <a href="https://www.blootrue.com/blog/how-to-add-reviews-to-odoo">How to add reviews to Odoo</a>.</p>
+<section class="container py-5 border-top">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">An outside service, and what is sent to it</h2>
+            <p>The block shows widgets from BlooTrue, an outside service run by BlooLab Technologies Inc. It needs a free BlooTrue account. The free plan shows 1 widget with the latest 10 reviews, which stay as they were on the day you make it, and a small BlooTrue badge under it. Paid plans are billed by BlooTrue, not through Odoo.</p>
+            <h4>What is sent to BlooTrue, and when</h4>
+            <ul>
+                <li><b>When an administrator clicks Connect BlooTrue:</b> this site's address, the platform (Odoo) and this module's version. Odoo sends nothing before that click.</li>
+                <li><b>While connected:</b> a request for the list of your widgets, when Settings or the block's panel is opened.</li>
+                <li><b>When you disconnect or uninstall:</b> that the connection has ended, or that the module was uninstalled.</li>
+                <li><b>When someone visits a page with the block:</b> their browser loads the widget from api.blootrue.com. As with any web request, our server then sees their IP address, their browser and the address of the page.</li>
+            </ul>
+            <p>Nothing else from Odoo is sent: no customers, orders or users.</p>
+            <p>The widget is drawn by our script, which runs in the visitor's browser, as a chat or reviews block does. No code is downloaded to your Odoo server: the module is all that runs there.</p>
+            <p>Privacy policy: www.blootrue.com/legal/privacy</p>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5 border-top">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Good to know</h2>
+            <p>Works on Odoo.sh and self-hosted Odoo, Community and Enterprise. Odoo Online can't install modules like this one. There, paste your BlooTrue embed code into Odoo's own Embed Code block.</p>
             <p>Questions? Write to us at <a href="mailto:info@blootrue.com">info@blootrue.com</a>.</p>
         </div>
     </div>

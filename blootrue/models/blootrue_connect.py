@@ -25,7 +25,7 @@ from odoo.exceptions import AccessError
 
 _logger = logging.getLogger(__name__)
 
-VERSION = '1.0.0'
+VERSION = '1.0.1'
 PLATFORM = 'odoo'
 APP = 'https://app.blootrue.com'
 API = 'https://api.blootrue.com'

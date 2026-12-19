@@ -11,6 +11,8 @@
                              help="Connect once, then drop the BlooTrue Reviews block on any page (edit the page, People category) and pick a widget.">
                         <field name="blootrue_connected" invisible="1"/>
                         <div class="content-group mt8" invisible="blootrue_connected">
+                            <div class="text-muted mb8">The block shows widgets from BlooTrue, an outside service, and needs a free BlooTrue account.</div>
+                            <div class="text-muted mb8">When you connect, Odoo sends BlooTrue this site's address, the platform (Odoo) and this module's version. It asks for the list of your widgets while you are connected, and tells BlooTrue when you disconnect or uninstall. Your visitors' browsers load the widgets from api.blootrue.com. Nothing else from Odoo is sent: no customers, orders or users. <a href="https://www.blootrue.com/legal/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
                             <button name="action_blootrue_connect" type="object" string="Connect BlooTrue" class="btn-primary"/>
                             <div class="text-muted mt8">No account yet? You can make a free one on the next page.</div>
                         </div>
